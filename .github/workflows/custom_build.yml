@@ -21,11 +21,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install platformio
 
-      - name: Build 4mb
-        run: pio run -e 4mb
+      - name: Build kits-edu
+        run: pio run -e kits-edu
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: firmware-custom
-          path: .pio/build/4mb/firmware.bin
+          path: .pio/build/kits-edu/firmware.bin
