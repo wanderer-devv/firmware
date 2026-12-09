@@ -19,11 +19,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install platformio
 
-      - name: Build env_4mb
-        run: pio run -e env_4mb
+      - name: Build 4mb
+        run: pio run -e 4mb
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: firmware-custom
-          path: .pio/build/env_4mb/firmware.bin
+          path: .pio/build/4mb/firmware.bin
